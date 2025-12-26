@@ -1,0 +1,13 @@
+{
+  "name": "Quick Link to QR",
+  "version": "0.0.1",
+  "manifest_version": 3,
+  "descripiton": "Makes links easier to forward by creating QR codes",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_title": "Quick Link to QR",
+    "default_popup": "./scripts/index.html"
+  }
+}
